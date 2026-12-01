@@ -1,0 +1,6 @@
+[submodule "projects/ds-quest"]
+	path = projects/ds-quest
+	url = https://github.com/Rabia-Nasir31/ds-quest
+[submodule "projects/intrusion-detector"]
+	path = projects/intrusion-detector
+	url = https://github.com/Rabia-Nasir31/intrusion-detector
